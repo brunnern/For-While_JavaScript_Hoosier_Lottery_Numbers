@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoosier Lottery Numbers</title>
+</head>
+<body>
+    <h1>Hoosier Lottery Numbers</h1>
+    <h3 class="lotNumbers1"></h3>
+    <h3 class="lotNumbers2"></h3>
+</body>
+<script>
+    // Part 1 - for loop
+    let displayNum1 = document.querySelector(".lotNumbers1");
+    let randNum1 = "";
+    for (let DELIMITER1 = 0; DELIMITER1 < 6; DELIMITER1++) {
+        console.log("For DELIMITER = "+DELIMITER1);
+        let rand1 = Math.floor(Math.random()*49)+1;
+        console.log(rand1);
+        randNum1 += ` ${rand1} `;
+    }
+    displayNum1.innerHTML = randNum1;
+
+    // Part 2 - while loop
+    let displayNum2 = document.querySelector(".lotNumbers2");
+    let randNum2 = "";
+    let DELIMITER2 = 0;
+    while (DELIMITER2 < 6) {
+        console.log("While DELIMITER = "+DELIMITER2);
+        let rand2 = Math.floor(Math.random()*49)+1;
+        console.log(rand2);
+        randNum2 += ` ${rand2} `;
+        DELIMITER2++;
+    }
+    displayNum2.innerHTML = randNum2;
+</script>
+</html>
